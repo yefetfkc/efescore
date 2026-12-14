@@ -1,0 +1,32 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "efescore",
+  "title": "efeScore",
+  "description": "efeScore maçlarında ara ve uygulamada aç.",
+  "icon": "icon.png",
+  "author": "efe",
+  "license": "MIT",
+  "platforms": ["macOS"],
+  "categories": ["Productivity"],
+  "commands": [
+    {
+      "name": "mac-ara",
+      "title": "efeScore: Maç Ara",
+      "subtitle": "efeScore",
+      "description": "efeScore uygulamasındaki maçlarda ara; Enter ile uygulamada aç.",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.93.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.4.0"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop"
+  }
+}

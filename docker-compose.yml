@@ -1,0 +1,19 @@
+services:
+  efescore:
+    build: .
+    container_name: efescore
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "127.0.0.1:8765:8765"   # yalnız bu bilgisayardan; dışarıya ters vekil ya da tünelle aç
+    volumes:
+      - efescore-veri:/data     # bildirim anahtarı, abonelikler, eşitlenen favoriler
+    mem_limit: 256m
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  efescore-veri:
